@@ -9,7 +9,7 @@ Include the header file Httpd.h
 
     #include <Httpd.h>
 
-Add any callbacks you require 
+Add any [Callbacks](https://github.com/megjlow/httpd/wiki/Callbacks) you require 
 
 Create a ServerSocket, in this example on port 80
 
