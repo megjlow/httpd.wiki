@@ -19,5 +19,5 @@ When a request is received which matches the url "/index.html" the callback func
       context->response()->setBody("<html><head></head><body>It works!</body></html>");
     }
 
-
-h->RegisterCallback("/gpio", (Callback)Pin, true);
+The third parameter on RegisterCallback specifies whether the url provided should be a wildcard match i.e. in this example any url starting with /gpio will match. ( /gpio1, /gpio2, /gpio1/1, /gpio1/1/1 will all match )
+    h->RegisterCallback("/gpio", (Callback)Pin, true);
