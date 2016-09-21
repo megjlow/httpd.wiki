@@ -9,6 +9,7 @@ The callback function is defined as
 
 ##Parameters
 RegiserCallback can be called with two or three parameters
+
     RegisterCallback(char* url, (Callback)CallbackFunction);
     RegisterCallback(char* url, (Callback)CallbackFunction, bool wildcard);
 
