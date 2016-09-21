@@ -1,13 +1,13 @@
 After creating an instance of the server you can attach callback functions to handle the incoming requests. 
 
 The callback function is defined as
-typedef void (*Callback)(HttpContext*);
+    typedef void (*Callback)(HttpContext*);
 
-Implementation
-void HandleRoot(HttpContext* context) {
-}
+##Implementation
+    void HandleRoot(HttpContext* context) {
+    }
 
-Two examples
+##Examples
 h->RegisterCallback("/index.html", (Callback)HandleRoot);
 When a request is received which matches the url "/index.html" the callback function will be invoked. When invoked the function will be passed an HttpContext object which is a container for the http request and response. The request has already been parsed and the http method, url, headers, etc are available. The response object is used to set up the request.
 
